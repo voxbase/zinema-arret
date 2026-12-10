@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>zinema s'arrête</title>
+<style>
+  :root { --fond:#fbf8f9; --encre:#1d1a1c; --doux:#6b6468; --rose:#FF4FA8; }
+  @media (prefers-color-scheme: dark) { :root { --fond:#141213; --encre:#f3eff1; --doux:#a49ca0; } }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--fond); color:var(--encre); }
+  body { display:flex; align-items:center; justify-content:center; padding:32px;
+         font:17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width:30rem; }
+  .marque { font-weight:800; font-size:1.05rem; letter-spacing:.01em; margin:0 0 2.2rem; }
+  .marque span { color:var(--rose); }
+  h1 { font-size:1.75rem; line-height:1.2; margin:0 0 .6rem; text-wrap:balance; }
+  p { margin:0 0 1rem; color:var(--doux); }
+  a { color:var(--encre); text-decoration-color:var(--rose); text-underline-offset:3px; }
+  hr { border:0; border-top:1px solid color-mix(in srgb, var(--doux) 30%, transparent); margin:2rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="marque">zinema<span>.</span></p>
+  <section lang="fr">
+    <h1>zinema s'arrête.</h1>
+    <p>Merci à toutes celles et à tous ceux qui l'ont essayé.</p>
+    <p>Une question : <a href="mailto:bonjour@zinema.tv">bonjour@zinema.tv</a></p>
+  </section>
+  <hr>
+  <section lang="en">
+    <h1>zinema has stopped.</h1>
+    <p>Thank you to everyone who gave it a try.</p>
+    <p>Questions: <a href="mailto:bonjour@zinema.tv">bonjour@zinema.tv</a></p>
+  </section>
+</main>
+</body>
+</html>
